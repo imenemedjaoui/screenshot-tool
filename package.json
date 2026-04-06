@@ -1,0 +1,16 @@
+{
+  "name": "screenshot-tool",
+  "version": "1.0.0",
+  "description": "Capture automatique de pages web en PNG via Playwright",
+  "type": "module",
+  "bin": {
+    "screenshot": "./screenshot.mjs"
+  },
+  "scripts": {
+    "capture": "node screenshot.mjs",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.59.0"
+  }
+}

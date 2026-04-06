@@ -1,0 +1,37 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "outDir": "./screenshots",
+  "viewport": { "width": 1440, "height": 900 },
+  "scale": 2,
+  "fullPage": true,
+  "waitMs": 2000,
+
+  "themes": ["light", "dark"],
+
+  "themeToggle": {
+    "localStorage": { "key": "theme", "value": "dark" },
+    "click": "button[aria-label='Toggle theme']"
+  },
+
+  "beforeAll": {
+    "path": "/",
+    "click": "button:has-text('Load demo')",
+    "waitAfter": 3000
+  },
+
+  "pages": [
+    { "name": "home",          "path": "/" },
+    { "name": "about",         "path": "/about" },
+    { "name": "dashboard",     "path": "/dashboard", "wait": 3000 },
+    { "name": "settings",      "path": "/settings" },
+    { "name": "modal-open",    "path": "/settings", "click": "button:has-text('Edit')", "waitAfter": 1000 }
+  ],
+
+  "mobile": {
+    "viewport": { "width": 390, "height": 844 },
+    "pages": [
+      { "name": "mobile-home", "path": "/", "fullPage": false },
+      { "name": "mobile-menu", "path": "/", "click": "button.menu-toggle", "waitAfter": 500 }
+    ]
+  }
+}
